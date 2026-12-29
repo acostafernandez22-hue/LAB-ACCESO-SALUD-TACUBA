@@ -9,10 +9,14 @@
     .card { background: #1e293b; border-radius: 16px; padding: 24px; max-width: 400px; width: 100%; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
     h1 { font-size: 1.35rem; margin: 0 0 8px; color: #38bdf8; }
     p { margin: 8px 0; line-height: 1.5; font-size: 0.95rem; color: #cbd5e1; }
-    .label { color: #94a3b8; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 16px; display: block; }
-    .btn { display: block; text-align: center; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 12px; font-size: 0.95rem; }
-    .maps { background: #0284c7; color: #fff; }
-    .wa { background: #16a34a; color: #fff; }
+    .label { color: #94a3b8; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 16px; display: block; }
+    .contact-box { background: #0f172a; border-radius: 10px; padding: 12px; margin-top: 8px; border: 1px solid #334155; }
+    .contact-title { font-size: 0.85rem; color: #e2e8f0; font-weight: 600; margin: 0 0 4px; }
+    .contact-num { font-size: 0.95rem; color: #94a3b8; margin: 0; }
+    .btn { display: block; text-align: center; padding: 13px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 10px; font-size: 0.92rem; box-sizing: border-box; }
+    .maps { background: #0284c7; color: #fff; margin-top: 16px; }
+    .wa-lab { background: #16a34a; color: #fff; }
+    .wa-asesor { background: #0d9488; color: #fff; }
     .copy { background: #334155; color: #e2e8f0; border: none; width: 100%; cursor: pointer; }
   </style>
 </head>
@@ -26,11 +30,20 @@
     <span class="label">Horario</span>
     <p>Lunes a viernes: 6:00 – 15:00 h<br>Sábado: 7:00 – 14:00 h</p>
 
-    <span class="label">Teléfonos</span>
-    <p>Tel: 55 5029 1909 · WhatsApp: 55 4187 7642</p>
+    <span class="label">Contacto</span>
+    <div class="contact-box">
+      <p class="contact-title">Laboratorio Acceso Salud</p>
+      <p class="contact-num">Tel: 55 5029 1909 · WA: 55 4187 7642</p>
+      <a class="btn wa-lab" href="https://wa.me/525541877642" target="_blank">💬 WhatsApp Laboratorio</a>
+    </div>
+
+    <div class="contact-box">
+      <p class="contact-title">Asesora: Angélica Zulaica Martínez</p>
+      <p class="contact-num">WA: 55 4349 0292</p>
+      <a class="btn wa-asesor" href="https://wa.me/525543490292" target="_blank">💬 WhatsApp Asesora (Angélica)</a>
+    </div>
 
     <a class="btn maps" href="https://www.google.com/maps/dir/?api=1&destination=Acceso+Salud+Tacuba+Calz+Mexico-Tacuba+787+CDMX" target="_blank">📍 Abrir ruta en Google Maps</a>
-    <a class="btn wa" href="https://wa.me/525541877642" target="_blank">💬 Enviar WhatsApp</a>
     <button class="btn copy" onclick="navigator.clipboard.writeText(document.getElementById('dir').innerText); this.innerText='✅ Dirección copiada';">📋 Copiar dirección</button>
   </div>
 </body>
